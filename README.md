@@ -1,4 +1,4 @@
-# 🔐 GeoIP-Augmented ML Firewall for Phishing Prevention
+# 🔐GeoIP-PhishShield
 
 A comprehensive cybersecurity solution that combines machine learning, GeoIP analysis, and UFW firewall integration to detect and block phishing threats in real-time.
 
